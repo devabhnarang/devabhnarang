@@ -1,4 +1,4 @@
-# 💫 About Me:
+#  About Me:
 Hi, I’m Devabh Narang, a BCA student from India learning Data Analysis, Data Science, and AI/ML. I’m exploring how data is cleaned, analyzed, and used to train AI models, with a focus on Python, SQL, statistics, visualization, and NLP. I enjoy learning by practicing on real datasets and projects.
 
 
